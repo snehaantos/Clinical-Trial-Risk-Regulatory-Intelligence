@@ -46,7 +46,7 @@ Microsoft Excel
 Dashboard Preview
 
 Home
-[Home Dashboard](home.png)
+![Home Dashboard](home.png)
 
 Clinical Trial Overview
 ![Clinical Trial Overview](Clinical%20Trial%20Overview.png)
