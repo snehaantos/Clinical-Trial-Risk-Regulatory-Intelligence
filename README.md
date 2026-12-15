@@ -73,17 +73,3 @@ Data Analytics | Business Intelligence | Clinical Research
 Created as a Data Analytics & Business Intelligence portfolio project.
 
 
-🔍 Key Areas
-
-Clinical Trial Performance
-Risk Analysis
-Regulatory Intelligence
-Compliance Monitoring
-
-📂 Project Type
-
-Data Analytics | Business Intelligence | Clinical Research
-
-👩‍💻 Author
-
-Created as a Data Analytics & Business Intelligence portfolio project.
