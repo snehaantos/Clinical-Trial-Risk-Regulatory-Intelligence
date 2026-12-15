@@ -68,8 +68,6 @@ Compliance Monitoring
 
 Data Analytics | Business Intelligence | Clinical Research
 
-👩‍💻 Author
 
-Created as a Data Analytics & Business Intelligence portfolio project.
 
 
